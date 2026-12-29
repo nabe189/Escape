@@ -1,0 +1,57 @@
+# Unity caches, logs and local settings
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Pp]rojectSettings/PackageManager.policy
+/.plastic/
+
+# Builds and diagnostic output
+/[Bb]uild/
+/[Bb]uilds/
+*.apk
+*.aab
+*.unitypackage
+*.app/
+sysinfo.txt
+crashlytics-build.properties
+
+# Generated IDE files
+/.vs/
+/.vscode/
+/.idea/
+/*.csproj
+/*.sln
+/*.slnx
+/*.suo
+/*.user
+/*.userprefs
+/*.pidb
+/*.booproj
+/*.opendb
+/*.VC.db
+*.csproj.user
+*.sln.DotSettings.user
+/Assets/Plugins/Editor/JetBrains*
+
+# Local credentials and signing files
+.env
+.env.*
+!.env.example
+.upmconfig.toml
+.npmrc
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
